@@ -1,7 +1,7 @@
-FROM python:3.12-slim
+# Fill in the three blanks, then save this file.
+FROM ______(1)______
 WORKDIR /app
 COPY requirements.txt .
-RUN pip install --no-cache-dir -r requirements.txt
+RUN pip install -r ______(2)______
 COPY . .
-EXPOSE 8501
-CMD ["streamlit", "run", "app.py", "--server.port=8501", "--server.address=0.0.0.0"]
+CMD ["python", "______(3)______"]
